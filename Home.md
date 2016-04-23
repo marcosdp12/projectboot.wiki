@@ -15,8 +15,11 @@ do programa.
 
 ##Para o futuro
 *Utilizar um banco de dados para guardar notas salvas;
+
 *Adicionar avisos de confirmação para algumas ações (fechar sem salvar, salvar edições, apagar nota, etc);
+
 *Melhorar visualmente a interface com o usuário;
+
 *Evoluir para um programa de criação e de armazenamento de questões.
 
 ##Execução
