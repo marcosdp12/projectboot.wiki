@@ -28,6 +28,8 @@ mesma tag.
 * Evoluir para um programa de criação e de armazenamento de questões.
 
 ##Execução
-Em breve, um vídeo será divulgado.
+Segue link do vídeo do programa em execução:
+https://www.youtube.com/watch?v=NOQuKt3QO04&feature=youtu.be
+
 
 
